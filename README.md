@@ -110,7 +110,7 @@ Use **Forgot password?** on the sign-in page. The link opens a page to choose a 
 
 ### Deploy (Vercel)
 
-1. Push this repo to GitHub (already set up at `atharva-ni/Gym-manager`).
+1. Push this repo to GitHub (already set up at `atharva-ni/gym-manager`).
 2. On [vercel.com](https://vercel.com) choose **Add New → Project**, import the repo, and add the environment variables from `.env.local` (`NEXT_PUBLIC_SUPABASE_URL`, `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY`, `NEXT_PUBLIC_SITE_URL`). `OWNER_EMAILS` is no longer used and can be removed.
 3. Deploy. In Supabase → **Authentication → URL Configuration**, set the Site URL to your Vercel address.
 
